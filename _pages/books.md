@@ -21,7 +21,7 @@ author_profile: true
               <span class="reading-separator">—</span>
               <span class="reading-author">{{ book.author }}</span>
               {% if book.status == "Reading" %}
-                <span class="reading-now-badge">Reading</span>
+                <span class="reading-now-badge">(Reading)</span>
               {% endif %}
             </div>
             {% if book.note %}

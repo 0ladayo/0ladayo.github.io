@@ -2,6 +2,7 @@
 
 html {
   scroll-behavior: smooth;
+  font-size: 17px !important;
 }
 
 /* ==========================================================================
@@ -54,6 +55,7 @@ code, pre {
   font-weight: 600;
   letter-spacing: -0.02em;
   font-size: 0.98rem;
+  margin-left: 0 !important;
 }
 
 .masthead__title a:hover {
@@ -83,11 +85,12 @@ code, pre {
 }
 
 .greedy-nav .visible-links li {
-  margin-left: 0.25rem;
+  margin-left: 0.2rem;
 }
 
 .greedy-nav .visible-links a {
-  padding: 0.35rem 0.7rem !important;
+  margin: 0 0.25rem !important;
+  padding: 0.35rem 0.65rem !important;
   border-radius: 6px;
 }
 
@@ -162,8 +165,6 @@ code, pre {
   color: #64748b;
   margin: -4px 0 28px 0;
   max-width: 720px;
-  text-align: justify;
-  text-justify: inter-word;
 }
 
 .archive {
@@ -240,17 +241,17 @@ code, pre {
 }
 
 .project-link {
-  color: #1e293b !important;
+  color: #2b6cb0 !important;
   font-weight: 500;
   text-decoration: underline !important;
-  text-decoration-color: #cbd5e1 !important;
+  text-decoration-color: rgba(43, 108, 176, 0.45) !important;
   text-underline-offset: 3px;
   transition: text-decoration-color 0.15s ease, color 0.15s ease;
 }
 
 .project-link:hover {
-  color: #0f172a !important;
-  text-decoration-color: #0f172a !important;
+  color: #2c5282 !important;
+  text-decoration-color: #2c5282 !important;
 }
 
 .link-sep {
@@ -361,13 +362,15 @@ code, pre {
   margin: 0 !important;
   padding: 0 !important;
   border-bottom: none !important;
-  font-size: 0.94rem;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif !important;
+  font-size: 0.96rem;
   line-height: 1.45;
   font-weight: 400 !important;
+  letter-spacing: 0 !important;
 }
 
 .article-title a {
-  color: #0f172a !important;
+  color: #1e293b !important;
   font-weight: 400 !important;
   text-decoration: underline !important;
   text-decoration-color: transparent !important;
@@ -395,14 +398,15 @@ code, pre {
 }
 
 /* ==========================================================================
-   Books Reading Log (Editorial Minimalist List)
+   Books Reading Log (Simple Bulleted System-Sans List)
    ========================================================================== */
 
 .reading-log {
   display: flex;
   flex-direction: column;
-  gap: 36px;
+  gap: 32px;
   max-width: 720px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
 }
 
 .reading-year-section {
@@ -410,80 +414,187 @@ code, pre {
 }
 
 .reading-year-heading {
-  font-size: 0.95rem;
-  font-weight: 500 !important;
-  color: #475569;
-  letter-spacing: -0.01em;
-  margin: 0 0 14px 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif !important;
+  font-size: 1.05rem;
+  font-weight: 600 !important;
+  color: #334155;
+  letter-spacing: 0 !important;
+  margin: 0 0 12px 0;
   padding-bottom: 8px;
-  border-bottom: 1px solid #e2e8f0;
+  border-bottom: 1px solid #eceef2;
 }
 
 .reading-list {
-  list-style: none;
-  padding: 0;
+  list-style: disc;
+  padding-left: 1.25rem;
   margin: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
 }
 
 .reading-item {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  padding-bottom: 18px;
-  border-bottom: 1px solid #f1f5f9;
+  display: list-item;
+  margin-bottom: 10px;
+  padding-bottom: 0;
+  border-bottom: none;
+  color: #334155;
 }
 
 .reading-item:last-child {
-  border-bottom: none;
-  padding-bottom: 0;
+  margin-bottom: 0;
 }
 
 .reading-item-main {
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 8px;
-  font-size: 0.92rem;
-  line-height: 1.5;
+  font-size: 0.94rem;
+  line-height: 1.55;
 }
 
 .reading-title {
-  font-weight: 500;
-  color: #0f172a;
+  font-weight: 400;
+  color: #334155;
 }
 
 .reading-separator {
-  color: #94a3b8;
+  color: #64748b;
   font-weight: 400;
+  margin: 0 3px;
 }
 
 .reading-author {
-  color: #64748b;
+  color: #334155;
   font-weight: 400;
 }
 
 .reading-now-badge {
-  font-size: 0.68rem;
-  font-weight: 500;
-  padding: 2px 7px;
-  border-radius: 4px;
-  background-color: #f1f5f9;
-  color: #475569;
-  border: 1px solid #e2e8f0;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: #64748b;
   margin-left: 4px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-transform: none;
+  letter-spacing: 0;
 }
 
 .reading-note {
-  font-size: 0.9rem;
+  font-size: 0.86rem;
   line-height: 1.6;
   color: #64748b;
-  margin: 0;
+  margin: 4px 0 0 0;
   text-align: justify;
   text-justify: inter-word;
+}
+
+/* ==========================================================================
+   Mobile & Tablet Responsiveness
+   ========================================================================== */
+
+@media (max-width: 64em) {
+  .archive {
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  html {
+    font-size: 16px !important;
+  }
+
+  .masthead__inner-wrap {
+    padding-top: 0.65rem;
+    padding-bottom: 0.65rem;
+  }
+
+  .greedy-nav {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+
+  .masthead__title {
+    width: 100%;
+  }
+
+  .masthead__title a {
+    margin: 0 !important;
+  }
+
+  .greedy-nav .visible-links {
+    justify-content: flex-start;
+    overflow: visible;
+    width: 100%;
+    flex: 0 0 100%;
+    gap: 14px;
+  }
+
+  .greedy-nav .visible-links li {
+    margin-left: 0;
+  }
+
+  .greedy-nav .visible-links a {
+    margin: 0 !important;
+    padding: 0.2rem 0 !important;
+  }
+
+  .greedy-nav .visible-links a:hover {
+    background-color: transparent;
+  }
+
+  .page__title {
+    font-size: 1.25rem !important;
+    margin-bottom: 14px !important;
+  }
+
+  .intro-text {
+    margin-bottom: 28px;
+  }
+
+  .intro-text p,
+  .project-content p,
+  .project-content li,
+  .reading-note {
+    text-align: left;
+  }
+
+  .projects-section {
+    margin-bottom: 36px;
+  }
+
+  .project-entry {
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+  }
+
+  .project-header {
+    gap: 10px;
+  }
+
+  .project-links {
+    gap: 10px;
+    line-height: 1.7;
+  }
+
+  .project-content ul {
+    margin-left: 16px;
+  }
+
+  .project-content code {
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .article-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+  }
+
+  .article-entry {
+    gap: 3px;
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+  }
+
+  .reading-list {
+    padding-left: 1.1rem;
+  }
 }
 
