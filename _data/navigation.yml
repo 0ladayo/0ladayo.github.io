@@ -1,2 +1,8 @@
 # main links
-# main:
+main:
+  - title: "Projects"
+    url: /
+  - title: "Blog"
+    url: /blog/
+  - title: "Books"
+    url: /books/

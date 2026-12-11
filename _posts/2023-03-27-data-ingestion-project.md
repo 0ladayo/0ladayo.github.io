@@ -4,21 +4,14 @@ title: "Data Ingestion Pipeline (Full, Incremental & CDC)"
 category: data-pipeline-engineering
 tools:
   - name: "Python"
-    icon: "fab fa-python"
   - name: "MySQL"
-    icon: "fas fa-database"
   - name: "Docker"
-    icon: "fab fa-docker"
   - name: "GCP BigQuery"
-    icon: "fas fa-cloud"
 links:
-  - title: "GitHub Repository"
+  - title: "GitHub"
     url: "https://github.com/0ladayo/data-ingestion"
-  - title: "Technical Write-up"
+  - title: "Write-up"
     url: "https://medium.com/codex/data-ingestion-full-data-ingestion-78f0dad296e9"
 ---
 
-Implemented three data ingestion strategies for moving data from a MySQL OLTP database to a GCP BigQuery data warehouse.
-
-**Key Highlights:**
-- **Ingestion Strategies**: Implemented Full Load, Timestamp-based Incremental Load, and Change Data Capture (CDC).
+Implemented three data ingestion strategies for moving data from a MySQL OLTP database to GCP BigQuery: Full Load, Timestamp-based Incremental Load, and Change Data Capture (CDC).

@@ -17,11 +17,11 @@ minimal_mistakes_skin    : "default" # "air", "aqua", "contrast", "dark", "dirt"
 # Site Settings
 locale                   : "en-US"
 rtl                      : # true, false (default) # turns direction of the page into right to left for RTL languages
-title                    : "Oladayo Portfolio"
+title                    : "Oladayo Siyanbola"
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "Oladayo Siyanbola"
-description              : "A portfolio of data engineering projects."
+description              : "Projects and writing on data pipelines, data modeling, and cloud infrastructure."
 url                      : "https://0ladayo.github.io"
 baseurl                  : ""
 repository               : "0ladayo/0ladayo.github.io"
@@ -115,7 +115,7 @@ analytics:
 author:
   name             : "Oladayo Siyanbola"
   avatar           : "/assets/images/Oladayo.jpg"
-  bio              : "Data Engineer specializing in data pipeline engineering and analytical data modeling."
+  bio              : "Building data pipelines, data models, and cloud infrastructure."
   location         : "United Kingdom"
   links:
     - label: "Email"

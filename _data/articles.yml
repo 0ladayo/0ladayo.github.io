@@ -1,0 +1,31 @@
+- title: "From Relational Models to Dimension Models: Architecting Oil & Gas Production Data"
+  publication: "Data Engineer Things"
+  date: "May 2026"
+  url: "https://medium.com/@Oladayo/from-relational-models-to-dimension-models-architecting-oil-gas-production-data-26a9c780e686/"
+  description: "Transformed normalized transactional models into a high-performance Kimball dimensional star schema on BigQuery using dbt, featuring SCD Type 2 history tracking and point-in-time joins."
+  tags: ["dbt", "Kimball Star Schema", "BigQuery", "Analytics Engineering"]
+  external: true
+
+- title: "From Flat Files to Relational Models: Architecting Oil & Gas Production Data"
+  publication: "Data Engineer Things"
+  date: "April 2026"
+  url: "https://medium.com/data-engineer-things/from-flat-files-to-relational-models-architecting-oil-gas-production-data-8c9c1e684408"
+  description: "Architected a normalized PostgreSQL 3NF operational database schema to handle oil & gas production data, enforce structural integrity, and track complex operational hierarchy."
+  tags: ["Data Modeling", "PostgreSQL", "3NF", "Architecture"]
+  external: true
+
+- title: "Infrastructure as Code (IaC) for Data Engineers: A Beginner’s Guide"
+  publication: "Data Engineer Things"
+  date: "April 2026"
+  url: "https://medium.com/data-engineer-things/infrastructure-as-code-iac-for-data-engineers-a-beginners-guide-7501a5fa6650"
+  description: "A practical guide showing why modern data engineering extends into infrastructure management, and how to use Terraform to provision repeatable, version-controlled cloud data stacks."
+  tags: ["Terraform", "IaC", "Cloud Infrastructure", "GCP"]
+  external: true
+
+- title: "Data Ingestion: Full Data Ingestion, Incremental Load & CDC"
+  publication: "Codex"
+  date: "March 2023"
+  url: "https://medium.com/codex/data-ingestion-full-data-ingestion-78f0dad296e9"
+  description: "A deep dive into three data ingestion strategies for reliably moving data from an OLTP MySQL database to a Google Cloud BigQuery data warehouse."
+  tags: ["Data Ingestion", "Python", "BigQuery", "CDC"]
+  external: true
